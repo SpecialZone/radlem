@@ -1,0 +1,252 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-image: url("./assets/RL3_TEXTURE.jpg");
+  padding: 0 20px;
+}
+#logo {
+  max-width: 500px;
+  width: 100%;
+  margin: 20px auto 0px auto;
+  display: block;
+}
+#main {
+  padding: 0 30px;
+}
+.link {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  margin: 40px auto;
+  display: block;
+  border: 2px solid white;
+  max-width: 500px;
+  text-align: center;
+  padding: 15px;
+  background-color: rgba(39, 39, 39, 0.3);
+  font-weight: bold;
+}
+#bio {
+  color: white;
+  font-size: 30px;
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+  text-transform: uppercase;
+  font-weight: bold;
+  text-shadow:
+    4px 0 0 #000,
+    -4px 0 0 #000,
+    0 4px 0 #000,
+    0 -4px 0 #000,
+    3px 3px 0 #000,
+    -3px -3px 0 #000,
+    3px -3px 0 #000,
+    -3px 3px 0 #000;
+}
+.link:hover {
+  background-color: rgba(255, 255, 255, 0.349);
+}
+.rubik-op {
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.bg-video-wrapper {
+  position: fixed;
+  inset: 0; /* top:0; right:0; bottom:0; left:0; */
+  z-index: -1; /* send behind page content */
+  overflow: hidden;
+  pointer-events: none; /* allow clicks through video */
+}
+/* center & cover video */
+.bg-video {
+  width: 100%;
+  height: 1048px;
+  max-width: 590px;
+  margin: 50px auto;
+  display: block;
+  border: 5px solid rgba(255, 255, 255, 0.082);
+
+  pointer-events: none;
+}
+@media (max-width: 640px) {
+  .bg-video {
+    height: 800px;
+  }
+}
+@media (max-width: 540px) {
+  .bg-video {
+    height: 700px;
+  }
+}
+@media (max-width: 440px) {
+  .bg-video {
+    height: 600px;
+  }
+}
+@media (max-width: 400px) {
+  .bg-video {
+    height: 500px;
+  }
+}
+.img-bg {
+  position: absolute;
+  top: 0;
+  background-image: url("./assets/RL3_TEXTURE.png");
+}
+.card {
+  background-color: rgb(17, 17, 17);
+  border-top: 5px solid rgba(255, 255, 255, 0.082);
+  border-bottom: 5px solid rgba(255, 255, 255, 0.082);
+  margin: 20px auto;
+  color: #dbdf5d;
+  max-width: 600px;
+  width: 100%;
+  font-size: 20px;
+}
+.band-name {
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+  font-size: 30px;
+}
+.card section {
+  padding: 50px;
+}
+.q {
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+.a {
+  margin-bottom: 40px;
+}
+.band-card img {
+  width: 100%;
+  display: block;
+}
+.band-img {
+  height: 380px;
+  background-size: cover;
+  background-position: center; /* keeps the top visible if bottom is cropped */
+}
+.desc {
+  padding: 50px;
+  font-size: 20px;
+  line-height: 30px;
+}
+.socials {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+.socials a {
+  font-size: 30px;
+  text-align: center;
+  padding: 20px;
+  cursor: pointer;
+  display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  color: #dbdf5d;
+}
+.socials a:hover {
+  background-color: rgba(255, 255, 255, 0.082);
+  color: #d0d617;
+}
+#nav {
+  background-color: rgba(255, 255, 255, 0.1);
+  background-color: rgb(17, 17, 17);
+  border-top: 5px solid rgba(255, 255, 255, 0.082);
+  border-bottom: 5px solid rgba(255, 255, 255, 0.082);
+  margin: 20px auto 40px auto;
+  display: flex;
+  max-width: 600px;
+  width: 100%;
+}
+.nav-section {
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+}
+@media (max-width: 720px) {
+  #nav {
+    display: block;
+  }
+}
+#nav a {
+  font-size: 20px;
+  display: block;
+  text-align: center;
+  padding: 20px 0;
+  color: #dbdf5d;
+  text-decoration: none;
+  flex: 1 1 0;
+  min-width: 0;
+  text-transform: uppercase;
+}
+#nav a:hover {
+  background-color: rgba(255, 255, 255, 0.082);
+}
+#poster {
+  width: 600px;
+  margin: 30px auto;
+  display: block;
+  border: 5px solid rgba(255, 255, 255, 0.082);
+}
+.bold {
+  font-weight: bold;
+}
+#rl-socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#rl-socials a {
+  background-color: #dbdf5d;
+  color: black;
+  width: 40px;
+  display: block;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  margin: 0px 10px;
+  border: 5px solid rgb(39, 39, 39);
+}
+#rl-socials a:hover {
+  background-color: #d0d617;
+}
+#contact a {
+  color: #dbdf5d;
+  word-wrap: break-word;
+}
+#contact a:hover {
+  color: #d0d617;
+}
+
+.video-wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.video-wrap iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120%;
+  height: 120%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  border: 0;
+}
