@@ -6,6 +6,10 @@
         Radioactive Lemon 3 is taking place on the 26th September 2026. 3PM -
         12AM.
       </p>
+      <img
+        src="../assets/RL3_MAIN_POSTER_MAY_ANNOUNCEMENT.jpg"
+        class="txt-img"
+      />
       <p class="q">Where is the venue?</p>
       <p class="a">
         The venue is The Butler pub in Reading. It's a cultural hub that
