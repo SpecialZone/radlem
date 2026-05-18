@@ -4,5 +4,12 @@
       "source": "/(.*)",
       "destination": "/index.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/tickets",
+      "destination": "https://buytickets.at/radioactivelemon/2209749",
+      "permanent": true
+    }
   ]
 }
