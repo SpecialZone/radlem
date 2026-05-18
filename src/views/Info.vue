@@ -36,7 +36,7 @@
         message us with any queries.
       </p>
       <p class="q">Is the event open to all ages?</p>
-      <p class="a">Yes, there's no age limit on entry.</p>
+      <p class="a">The venue has a 14+ age limit.</p>
     </section>
   </Card>
 </template>
