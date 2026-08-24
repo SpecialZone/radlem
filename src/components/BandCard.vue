@@ -7,13 +7,25 @@
     ></div>
     <div class="desc">{{ band.desc }}</div>
     <div class="socials">
-      <a :href="band.fb" target="_blank" rel="noopener noreferrer"
+      <a
+        v-if="band.fb !== null"
+        :href="band.fb"
+        target="_blank"
+        rel="noopener noreferrer"
         ><i class="fab fa-facebook-f"></i
       ></a>
-      <a :href="band.ig" target="_blank" rel="noopener noreferrer"
+      <a
+        v-if="band.ig !== null"
+        :href="band.ig"
+        target="_blank"
+        rel="noopener noreferrer"
         ><i class="fab fa-instagram"></i
       ></a>
-      <a :href="band.bc" target="_blank" rel="noopener noreferrer"
+      <a
+        v-if="band.bc !== null"
+        :href="band.bc"
+        target="_blank"
+        rel="noopener noreferrer"
         ><i class="fab fa-bandcamp"></i
       ></a>
     </div>

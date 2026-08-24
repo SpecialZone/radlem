@@ -192,6 +192,20 @@ body {
 #nav a:hover {
   background-color: rgba(255, 255, 255, 0.082);
 }
+.subheader {
+  font-size: 35px;
+  color: #dbdf5d;
+  text-align: center;
+  text-shadow:
+    4px 0 0 #000,
+    -4px 0 0 #000,
+    0 4px 0 #000,
+    0 -4px 0 #000,
+    3px 3px 0 #000,
+    -3px -3px 0 #000,
+    3px -3px 0 #000,
+    -3px 3px 0 #000;
+}
 #poster {
   width: 600px;
   margin: 30px auto;

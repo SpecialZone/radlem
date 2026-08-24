@@ -4,8 +4,15 @@ import legsonwheels from "./assets/legs on wheels.jpg";
 import themopcollective from "./assets/the mop collective.jpg";
 import thesoundsofursa from "./assets/the sounds of ursa.jpg";
 import trespantalon from "./assets/tres pantalon.jpg";
+import thelimes from "./assets/the limes.png";
+import johnmitchell from "./assets/John Mitchell.png";
+import mrpineapple from "./assets/MrPineapple.jpg";
+import ryanodonoghue from "./assets/ryanodonoghue.png";
+import chrisbeales from "./assets/chrisbeales.png";
+import ocean from "./assets/ocean.png";
+import sugardarling from "./assets/sugardarling.jpg";
 
-export default [
+export const mainstage = [
   {
     name: "a.P.A.t.T.",
     img: apatt,
@@ -53,5 +60,63 @@ export default [
     ig: "https://www.instagram.com/trespantalon/",
     fb: "https://www.facebook.com/trespantalon",
     bc: "https://trespantalon.bandcamp.com/album/live-from-the-shed",
+  },
+  {
+    name: "The Limes",
+    img: thelimes,
+    desc: "The Limes are a long-standing force in the South’s alt-rock scene, evolving their sound over two decades into a rich blend of insightful lyrics, driving rhythms and expansive dreamy melodies shaped by guitars and pedal-driven violin. Their live sets are immersive and hypnotic, pulling audiences into another dimension and layered textures and atmospheric energy. A band with history, identity and unmistakeable presence.",
+    ig: "https://www.instagram.com/the_limes_band",
+    fb: "https://www.facebook.com/thelimesofficial",
+    bc: null,
+  },
+];
+
+export const acousticstage = [
+  {
+    name: "John Mitchell",
+    img: johnmitchell,
+    desc: "",
+    ig: "https://www.facebook.com/johnchristianmitchell",
+    fb: "https://www.instagram.com/john_christianmitchell",
+  },
+  {
+    name: "Mr Pineapple",
+    img: mrpineapple,
+    desc: "",
+    ig: "https://www.instagram.com/mr_pineapple_band/",
+    fb: "https://www.facebook.com/MrPineapple",
+    bc: "https://mrpineapple.bandcamp.com/album/live-in-the-shed-ep",
+  },
+  {
+    name: "Ryan O'Donoghue",
+    img: ryanodonoghue,
+    desc: "",
+    ig: null,
+    fb: null,
+    bc: null,
+  },
+  {
+    name: "Chris Beales",
+    img: chrisbeales,
+    desc: "",
+    ig: "https://www.instagram.com/cbheretics/",
+    fb: null,
+    bc: null,
+  },
+  {
+    name: "Ocean Stegosaurus Tardigrade",
+    img: ocean,
+    desc: "",
+    ig: "https://www.instagram.com/oceanstegosaurustardigrade/",
+    fb: null,
+    bc: null,
+  },
+  {
+    name: "Sugar Darling",
+    img: sugardarling,
+    desc: "",
+    ig: "https://www.instagram.com/sugardarlingband/",
+    fb: "https://www.facebook.com/profile.php?id=100063610145648",
+    bc: "https://sugardarling.bandcamp.com/",
   },
 ];
