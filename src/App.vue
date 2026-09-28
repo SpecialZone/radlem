@@ -7,7 +7,7 @@ import RLSocials from "./components/RLSocials.vue";
   <div class="rubik-op">
     <img src="./assets/RL-Logo.png" id="logo" />
     <RLSocials />
-    <Nav />
+    <!-- <Nav /> -->
     <router-view />
   </div>
 </template>

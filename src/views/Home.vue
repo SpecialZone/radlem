@@ -3,6 +3,8 @@
   <div id="main">
     <div id="bio">
       <p>Day of experimental prog, metal, psychedelia & art rock</p>
+      <br />
+      <p>RADIOACTIVE LEMON 4 COMING 2027</p>
     </div>
     <!-- <img src="../assets/RL3_POSTER.png" id="poster" /> -->
     <!-- <div id="links">
